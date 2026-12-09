@@ -13,8 +13,8 @@ graph TD
     D -->|git pull = fetch + merge| A
     
     C -->|git checkout| A
-    C -->|git reset --soft| B
-    C -->|git reset --mixed| A
+    C -->|git reset --soft| C
+    C -->|git reset --mixed| B
     
     B -->|git reset HEAD file| A
     B -->|git restore --staged file| A
